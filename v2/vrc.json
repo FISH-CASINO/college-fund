@@ -5,7 +5,7 @@
         {"name":"DemonitizedBoi", "perms":255},
         {"name":"TheZiver", "perms":255},
         {"name":"200Tigersbloxed", "perms":255},
-        {"name":"Koizotal", "perms":255},
+        {"name":"koizotal", "perms":255},
 
         {"name":"Technobiotic", "perms":128},
         {"name":"Robaws", "perms":128},
@@ -15,6 +15,7 @@
         {"name":"Nerve Ape", "perms":128},
         {"name":"Y E S？", "perms":128},
         {"name":"VerЅe", "perms":128},
+        {"name":"Whyled", "perms":128}
         
         {"name":"Friiiday", "perms":64},
         {"name":"-Thimo-", "perms":64},
@@ -28,7 +29,7 @@
         {"name":"Lord Unicron", "perms":64}
     ],
     "items": {
-        "guns":false,
+        "guns":true,
         "twinTowers":false
     }
 }
